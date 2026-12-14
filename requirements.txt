@@ -1,0 +1,16 @@
+
+langchain
+langchain-core
+langchain-openai
+langgraph
+langchain-tavily
+requests
+beautifulsoup4
+trafilatura
+tavily-python
+
+python-dotenv
+pydantic
+tenacity
+
+streamlit
